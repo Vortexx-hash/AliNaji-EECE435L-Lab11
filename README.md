@@ -3,6 +3,10 @@
 Ali Naji's Hello World console application prints `Hello, World from Ali_Naji!`.
 The Windows version is written in C# and the Linux version is written in C.
 
+For screenshots and explanations of how both packages were built, inspected,
+and installed, and how the installed application ran on each platform, see the
+[Lab 11 report](https://github.com/Vortexx-hash/AliNaji-EECE435L-Lab11/blob/main/AliNaji-Lab11-Report.docx).
+
 | Submission file | Purpose |
 | --- | --- |
 | [Windows MSI](packages/helloworld_Ali_Naji.msi) | 64-bit Windows installer |
@@ -10,7 +14,6 @@ The Windows version is written in C# and the Linux version is written in C.
 | [Source ZIP](source.zip) | Application source, build scripts, packaging definitions, and documentation |
 | [WiX package definition](packaging/windows/Package.wxs) | MSI metadata, feature, components, and install paths |
 | [Debian control file](packaging/debian/DEBIAN/control) | Package metadata and runtime dependency |
-| [Screenshot checklist](screenshots/README.md) | Commands and views for the required proof |
 
 ## Windows
 
