@@ -1,0 +1,14 @@
+Hello World from Ali Naji
+
+This console application prints: Hello, World from Ali_Naji!
+
+Windows
+Install the MSI, then open PowerShell and run:
+  & "$env:ProgramFiles\Hello World - Ali Naji\helloworld.exe"
+To uninstall, open Programs and Features (appwiz.cpl), select
+Hello World - Ali Naji, and click Uninstall.
+
+Debian or Ubuntu
+Install the DEB, then enter helloworld in your terminal. The installed
+executable is /usr/local/bin/helloworld.
+To uninstall, run sudo dpkg -r helloworld.

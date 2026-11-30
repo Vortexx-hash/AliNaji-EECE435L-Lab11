@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Hello World - Ali Naji"
+           Manufacturer="Ali Naji"
+           Version="1.0.0"
+           UpgradeCode="678DA569-26D4-4E7A-A0B3-F80858C550C5"
+           Scope="perMachine">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Hello World is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Hello World - Ali Naji">
+        <Component Id="Application">
+          <File Id="HelloWorldExe" Source="$(var.ExePath)" KeyPath="yes" />
+        </Component>
+        <Directory Id="DOCUMENTATION" Name="docs">
+          <Component Id="Readme">
+            <File Id="ReadmeFile" Source="$(var.ReadmePath)" KeyPath="yes" />
+          </Component>
+          <Component Id="UserGuide">
+            <File Id="UserGuideFile" Source="$(var.GuidePath)" KeyPath="yes" />
+          </Component>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+
+    <Feature Id="HelloWorld" Title="Hello World" Level="1">
+      <ComponentRef Id="Application" />
+      <ComponentRef Id="Readme" />
+      <ComponentRef Id="UserGuide" />
+    </Feature>
+  </Package>
+</Wix>
